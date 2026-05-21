@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "description": "Nomad headless browser engine. Extract structured data from web pages at 17,000 pages/sec.",
+  "description": "Nomad headless browser engine. Extract structured web data 100x faster than Chrome.",
   "homepage": "https://nomad.abdallahzain.dev",
   "license": "AGPL-3.0",
   "architecture": {
@@ -10,8 +10,8 @@
         "https://github.com/Abdallah4Z/Nomad/releases/download/v1.2.0/nom-windows-x86_64.exe"
       ],
       "hash": [
-        "TODO-run-scoop-hash-nomad-daemon-windows-x86_64.exe",
-        "TODO-run-scoop-hash-nom-windows-x86_64.exe"
+        "414c9c49e77cfeae6538d00c96297d4dec9307ef32e66148cc3cea25c0dfcd39",
+        "4ca27181ee8b73c07e09a918130af6fa1f6b40bdd59279f0b832db5aed3aaf77"
       ]
     }
   },
